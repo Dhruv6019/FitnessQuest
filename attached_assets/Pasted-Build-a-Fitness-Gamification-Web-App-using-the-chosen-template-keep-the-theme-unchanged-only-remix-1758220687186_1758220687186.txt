@@ -1,0 +1,109 @@
+Build a Fitness Gamification Web App using the chosen template (keep the theme unchanged, only remix). The app must implement all functionalities from Below listed. The website should be fully functional, responsive, and bug-free without using Supabase.
+
+✅ Mandatory Functionalities:
+
+User Authentication & Profiles
+
+Secure signup/login system (email & password).
+
+User profile includes: Name, email, profile picture, fitness goals, weight, height, age, activity preferences.
+
+Profile picture upload & update.
+
+Workout Tracking
+
+Log different workouts (running, cycling, gym, yoga, swimming, etc.).
+
+Fields: duration, distance, calories burned, intensity level.
+
+Edit or delete workout logs.
+
+Show daily, weekly, and monthly workout summaries.
+
+Fitness Challenges
+
+Users can join challenges (e.g., "Run 5 km in 7 days", "10 workouts in a week").
+
+Real-time progress tracking.
+
+Bonus points awarded when completed.
+
+Gamification & Rewards
+
+Points system: earn points for workouts.
+
+Badges for milestones (e.g., 7-day streak → “Consistency Champion”, 100 workouts → “Fitness Beast”).
+
+Levels increase based on accumulated points.
+
+Redeemable rewards (virtual rewards, discount coupons, premium templates).
+
+Leaderboard & Social Features
+
+Display global leaderboard by points, calories burned, or streaks.
+
+Users can follow friends.
+
+Compare workout stats with others.
+
+Challenge friends directly.
+
+Progress Dashboard
+
+Graphs & charts: daily/weekly/monthly activity, calories vs. goal, badges, points, leaderboard rank.
+
+Clear visual representation of achievements & progress.
+
+Notifications & Reminders
+
+Alerts for daily workouts, new challenges, streak warnings, badge unlocks.
+
+Notifications visible inside app.
+
+Admin Features
+
+Admin dashboard to:
+
+Create/manage fitness challenges.
+
+Manage badges, rewards, and users.
+
+Moderate leaderboard data.
+
+Optional Integration (toggle)
+
+Provide integration option for Google Fit / Apple Health / smartwatches (steps, calories, distance).
+
+Responsive Design
+
+Must work 100% properly on desktop, tablet, and mobile.
+
+⚡ Non-Functional Requirements:
+
+Real-time updates (leaderboard, rewards, badges).
+
+Secure handling of fitness data.
+
+Optimized performance for quick logging & dashboard updates.
+
+Scalable architecture for multiple active users.
+
+Fully responsive UI (theme unchanged).
+
+🧪 Testable Scenarios:
+
+Register/login with valid details → account created.
+
+Log a workout with duration & calories → saved & shown on dashboard.
+
+Complete a challenge → bonus points awarded.
+
+Earn points & unlock badge → badge visible.
+
+View leaderboard → rankings update instantly.
+
+Redeem points → reward applied.
+
+Miss a streak day → streak resets with notification.
+
+Open on mobile → fully responsive & functional.
