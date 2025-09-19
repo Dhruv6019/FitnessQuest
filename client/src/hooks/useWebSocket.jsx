@@ -2,15 +2,14 @@ import { useEffect, useState, useRef } from 'react';
 import { useAuth } from './useAuth';
 import { useQueryClient } from '@tanstack/react-query';
 import { useToast } from './use-toast';
-import type { WebSocketMessage } from '@/types';
 
 export function useWebSocket() {
   const { user, isAuthenticated } = useAuth();
   const [isConnected, setIsConnected] = useState(false);
-  const wsRef = useRef<WebSocket | null>(null);
+  const wsRef = useRef(null);
   const queryClient = useQueryClient();
   const { toast } = useToast();
-  const reconnectTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const reconnectTimeoutRef = useRef(null);
   const reconnectAttempts = useRef(0);
 
   const connect = () => {
@@ -30,7 +29,7 @@ export function useWebSocket() {
 
       wsRef.current.onmessage = (event) => {
         try {
-          const message: WebSocketMessage = JSON.parse(event.data);
+          const message = JSON.parse(event.data);
           
           switch (message.type) {
             case 'leaderboard_update':
